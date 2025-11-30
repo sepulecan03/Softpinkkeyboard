@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #ffe6f0; /* soft pink background */
+}
+
+.container {
+    background-color: #fff0f5; /* lighter soft pink */
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+#screen {
+    height: 50px;
+    margin-bottom: 10px;
+    font-size: 20px;
+    border: 2px solid #ffb6c1;
+    border-radius: 10px;
+    line-height: 50px;
+    color: #333;
+}
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 70px);
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.keypad button {
+    padding: 15px;
+    font-size: 24px; /* besar supaya icon jelas */
+    border: none;
+    border-radius: 10px;
+    background-color: #ffb6c1;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.keypad button:hover {
+    background-color: #ff99aa;
+    transform: scale(1.05);
+}
+
+#enter, #backspace {
+    background-color: #ff8fb3;
+}
+
+#enter:hover, #backspace:hover {
+    background-color: #ff6699;
+}
+
+#continue {
+    display: none;
+    padding: 12px 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background-color: #ff99aa;
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+#continue:hover {
+    background-color: #ff6688;
+    transform: scale(1.05);
+}
